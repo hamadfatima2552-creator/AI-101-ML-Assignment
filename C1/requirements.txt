@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+torch
+datasets
+tqdm
+sacrebleu
+transformers
+sentencepiece
+jupyter
